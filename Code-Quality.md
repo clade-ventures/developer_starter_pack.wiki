@@ -1,7 +1,7 @@
 Welcome to the developer_starter_pack wiki!
 
 Here's some things that you need to know to code, according to our previous discussion on having a qualified code. Please read carefully and implement it in your code as well. 
-If you have something to add according writing a qualified code, please kindly raise a discussion and update the wiki! Or, if you have question, please kindly ask the team. Have a fun day coding!
+If you have something to add according writing a qualified code or other developer starter pack, please kindly raise a discussion and update the wiki! Or, if you have question, please kindly ask the team. Have a fun day coding!
 
 
 ***
